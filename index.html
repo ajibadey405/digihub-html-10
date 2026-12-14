@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Example Company</title>
+  <meta name="description" content="Learn about our team and services.">
+  
+</head>
+<body>
+  <header>
+    <p><strong>Example Company</strong></p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services">Our services</a></li>
+        <li><a href="/about" aria-current="page">About us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About Us</h1>
+    <p>Meet the people who make our work possible.</p>
+
+    <section aria-labelledby="team-heading">
+      <h2 id="team-heading">Our team</h2>
+      <img class="team-photo" src="team.jpg"
+           alt="Members of the Example Company team standing together at the office">
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Get in touch</h2>
+      <form action="/contact" method="post">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <button type="submit">Send enquiry</button>
+      </form>
+    </section>
+
+    <p>Explore <a href="/services">our services and support options</a>.</p>
+    <button type="button" id="login-button">Login</button>
+  </main>
+
+  <footer><p>&copy; 2026 Example Company.</p></footer>
+</body>
+</html>
